@@ -1,0 +1,17 @@
+# Example app configuration. Use this when creating/configuring your Shopify app.
+# Replace the URL with your deployed backend URL.
+client_id = "YOUR_SHOPIFY_API_KEY"
+name = "Palo Alto COD Orders"
+application_url = "https://YOUR-BACKEND-DOMAIN"
+embedded = false
+
+[access_scopes]
+scopes = "read_products,write_draft_orders"
+
+[app_proxy]
+url = "https://YOUR-BACKEND-DOMAIN/proxy"
+prefix = "apps"
+subpath = "cod-order"
+
+[build]
+automatically_update_urls_on_dev = false
